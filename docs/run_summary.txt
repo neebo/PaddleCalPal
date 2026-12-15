@@ -1,6 +1,5 @@
 List page: 33 race links found
   [skip: no small-craft class (OC1/OC2/V1/surfski)] 2026-12-31 SDCKT Team Membership October-December 2026 | San Diego, CA | [] | https://paddleguru.com/races/SDCKTTeamMembershipOctoberDecember2026
-  [KEEP] 2026-12-13 Redwood Water Sports December Paddle Race 2026 | Redwood City, CA | ['surfski'] | https://paddleguru.com/races/RedwoodWaterSportsDecemberPaddleRace2026
   [KEEP] 2027-01-10 Redwood Water Sports January Paddle Race 2027 | Redwood City, CA | ['surfski'] | https://paddleguru.com/races/RedwoodWaterSportsJanuaryPaddleRace2027
   [skip: not CA] 2027-01-23 Return to the Pier 2027 | None | ['OC1', 'OC2', 'OC6', 'V1', 'surfski'] | https://paddleguru.com/races/ReturntothePier2027
   [not CA] Texas Winter 100K 2027 / Festival Beach Boat Ramp Nash Hernandez Senior Rd Austin, TX 78702 / January 23 / The
@@ -10,6 +9,7 @@ List page: 33 race links found
   [not CA] Treasure Coast Paddle Battle 2027 / Fort Pierce, FL, USA / March 6 / This race features a 10k course, which st
   [KEEP] 2027-03-07 Redwood Water Sports March Paddle Race 2027 | Redwood City, CA | ['surfski'] | https://paddleguru.com/races/RedwoodWaterSportsMarchPaddleRace2027
   [skip: not CA, no small-craft class (OC1/OC2/V1/surfski)] 2027-03-07 Florida State Outrigger Regatta 2027 | None | ['OC6'] | https://paddleguru.com/races/FloridaStateOutriggerRegatta2027
+  [KEEP] 2027-03-26 Santa Cruz Paddlefest 2027 | Santa Cruz, CA | ['OC1', 'surfski'] | https://paddleguru.com/races/SantaCruzPaddlefest2027
   [not CA] Chiberia Cold Water Classic 2027 / 2430 North Cannon Drive, Chicago, IL, USA / March 27 / Grab your Dry/Wetsui
   [skip: not CA, no small-craft class (OC1/OC2/V1/surfski)] 2027-04-10 Pea River Lower 63 2027 | None | [] | https://paddleguru.com/races/PeaRiverLower632027
   [not CA] Lake Livingston Paddle Festival 2027 / MX4R+XQG West Livingston, TX 77351, USA / April 10 - April 11, 2027 / J
