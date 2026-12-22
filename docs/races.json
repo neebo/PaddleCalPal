@@ -1,6 +1,6 @@
 {
   "source": "https://paddleguru.com/races?search=&sport=all",
-  "generated_at": "2026-12-15T14:02:51+00:00",
+  "generated_at": "2026-12-22T00:44:31+00:00",
   "filter": "California, upcoming, small craft only: OC1, OC2, V1 or surfski (SS1/SS2) classes",
   "races": [
     {
@@ -32,6 +32,17 @@
       "date": "2027-02-07",
       "location": "Redwood City, CA",
       "crafts": [
+        "surfski"
+      ],
+      "california": true
+    },
+    {
+      "name": "NAC Hal Rosoff Classic 2027",
+      "url": "https://paddleguru.com/races/NACHalRosoffClassic2027",
+      "date": "2027-02-13",
+      "location": "Newport Beach, CA",
+      "crafts": [
+        "OC1",
         "surfski"
       ],
       "california": true
@@ -107,6 +118,13 @@
       "name": "SDCKT Team Membership October-December 2026",
       "url": "https://paddleguru.com/races/SDCKTTeamMembershipOctoberDecember2026",
       "date": "2026-12-31",
+      "crafts": [],
+      "reason": "no small-craft class"
+    },
+    {
+      "name": "SDCKT Team Membership January-March 2027",
+      "url": "https://paddleguru.com/races/SDCKTTeamMembershipJanuaryMarch2027",
+      "date": "2027-01-01",
       "crafts": [],
       "reason": "no small-craft class"
     }
