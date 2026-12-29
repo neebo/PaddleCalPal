@@ -1,4 +1,4 @@
-List page: 41 race links found
+List page: 51 race links found
   [skip: no small-craft class (OC1/OC2/V1/surfski)] 2026-12-31 SDCKT Team Membership October-December 2026 | San Diego, CA | [] | https://paddleguru.com/races/SDCKTTeamMembershipOctoberDecember2026
   [skip: no small-craft class (OC1/OC2/V1/surfski)] 2027-01-01 SDCKT Team Membership January-March 2027 | San Diego, CA | [] | https://paddleguru.com/races/SDCKTTeamMembershipJanuaryMarch2027
   [not CA] PNWORCA Winter Series Race #1: Wasabi Bridge To Bridge 2027 / 12800 Northwest Marina Way, Portland, OR 97231, 
@@ -23,6 +23,7 @@ List page: 41 race links found
   [not CA] Paddle Locos Race 2027 / Adventure Mystic 15 Holmes Street Mystic, CT 06355 / May 1 / Paddle Locos Race is a 3
   [skip: not CA] 2027-05-15 6th Annual Navarre Paddle Classic 2027 | None | ['OC2'] | https://paddleguru.com/races/6thAnnualNavarrePaddleClassic2027
   [not CA] Thief Neck Island Paddle Quest DUO 2027 / Rockwood Marina & RV Resort 1500 Pumphouse Rd Rockwood, TN 37854 / M
+  [not CA] Clearwater Beach Classic 2027 / Clearwater, FL, USA / May 15 - May 16, 2027 / Clearwater Outrigger Canoe Club,
   [KEEP] 2027-05-16 Redwood Water Sports May Paddle Race 2027 | Redwood City, CA | ['surfski'] | https://paddleguru.com/races/RedwoodWaterSportsMayPaddleRace2027
   [not CA] Suwannee River 230 2027 / Griffis Fish Camp, 10257 GA-177, Fargo, GA 31631 / May 22 - May 26, 2027 / The 12th 
   [not CA] LCKC Spring Cup 2027 / 3105 Clarks Bridge Road, Gainesville, GA, USA / May 22 / The 2nd Annual LCKC Spring Cup
@@ -31,12 +32,21 @@ List page: 41 race links found
   [skip: not CA] 2027-06-12 Hiawassee Brew Classic 2027 | None | ['OC1', 'OC2', 'V1', 'surfski'] | https://paddleguru.com/races/HiawasseeBrewClassic2027
   [not CA] Charles Island 2027 / 113 East Broadway Milford, CT / June 19 / Join us in celebrating 12 years of the Northea
   [not CA] Paddle Mania 2027 / 3105 Clarks Bridge Road, Gainesville, GA, USA / June 26 / The 11th Annual Paddle Mania rac
+  [not CA] Belle Isle Classic 2027 / Belle Isle Athletic Shelter, Vista Drive, Detroit, MI, USA / June 26 / 7 mile paddle
+  [skip: not CA] 2027-07-12 2027 PWW Canoe Ocean Racing (Surfski) World Cup - USA | None | ['surfski'] | https://paddleguru.com/races/2027PWWCanoeOceanRacingSurfskiWorldCupUSA
+  [not CA] Blackburn Challenge 2027 / 32 Leslie O Johnson Rd, Gloucester, MA 01930, USA / July 24 / Considered the “Bosto
+  [skip: not CA] 2027-08-06 2027 PWW Canoe Ocean Racing (Surfski) World Cup - Australia | None | ['surfski'] | https://paddleguru.com/races/2027PWWCanoeOceanRacingSurfskiWorldCupAustralia
+  [skip: not CA] 2027-08-14 RAPA NUI - Power Island 2027 | None | ['OC2', 'surfski'] | https://paddleguru.com/races/RAPANUIPowerIsland2027
   [not CA] The Trojan! 2027 / Athens, NY / August 21 / Finishing in Athens, NY, Paddlers start in Henry Hudson Park, Selk
+  [skip: not CA] 2027-08-26 2027 PWW Canoe Ocean Racing (Surfski) World Cup - France | None | ['surfski'] | https://paddleguru.com/races/2027PWWCanoeOceanRacingSurfskiWorldCupFrance
   [not CA] Lowcountry PaddleFest presented by OluKai 2027 / Fishing Cooperative Park, Squire Pope Rd, Hilton Head Island,
   [not CA] Thief Neck Island Paddle Quest 2027 / 1500 Pumphouse Rd, Rockwood, TN 37854, USA / September 25 / TNIPQ offers
   [not CA] Chattahoochee HalfJack 2027 / 3105 Clarks Bridge Road, Gainesville, GA, USA / September 25 / The 2nd Annual Ch
+  [skip: not CA] 2027-09-30 2027 PWW Canoe Ocean Racing (Surfski) World Championships | None | ['surfski'] | https://paddleguru.com/races/2027PWWCanoeOceanRacingSurfskiWorldChampionships
+  [skip: not CA] 2027-09-30 2027 PWW Canoe Ocean Racing (Surfski) World Cup - Madeira | None | ['surfski'] | https://paddleguru.com/races/2027PWWCanoeOceanRacingSurfskiWorldCupMadeira
   [skip: test listing] 2027-10-01 Payton test race 2027 | San Diego, CA | ['surfski'] | https://paddleguru.com/races/Paytontestrace2027
   [skip: not CA, no small-craft class (OC1/OC2/V1/surfski)] 2027-10-02 2027 Great Alabama 650 | None | [] | https://paddleguru.com/races/2027GreatAlabama650
   [not CA] LCKC Paddlefest 2027 / 3105 Clarks Bridge Road, Gainesville, GA, USA / October 30 / The 2nd Annual LCKC Paddle
   [not CA] NISH OUTRIGGER CHALLENGE MIAMI 2027 / 4020 Virginia Beach Dr, Miami, FL 33149 / November 06 - November 07, 202
   [KEEP] 2027-08-01 Green Buoy Battle 2027 | Dana Point, CA | ['OC1', 'V1', 'surfski'] | https://paddleguru.com/races/GreenBuoyBattle2027
+  [skip: not CA] 2027-11-18 2027 PWW Canoe Ocean Racing (Surfski) World Cup - Brazil | None | ['surfski'] | https://paddleguru.com/races/2027PWWCanoeOceanRacingSurfskiWorldCupBrazil
